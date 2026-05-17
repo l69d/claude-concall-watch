@@ -1,0 +1,19 @@
+# Data — too large / regenerable
+data/transcripts/
+data/universe.json
+data/.cache/
+
+# Logs
+logs/
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env
+
+# OS
+.DS_Store

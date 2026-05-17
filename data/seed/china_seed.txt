@@ -1,0 +1,67 @@
+# Top Chinese companies with English-language transcripts.
+# US-listed ADRs (NYSE/NASDAQ) and HK-listed dual listings.
+# Lines starting with # are comments. One ticker per line.
+
+# === US-listed Chinese ADRs ===
+BABA      # Alibaba
+PDD       # PDD Holdings (Pinduoduo/Temu)
+JD        # JD.com
+NTES      # NetEase
+BIDU      # Baidu
+TME       # Tencent Music
+BILI      # Bilibili
+TCOM      # Trip.com
+LI        # Li Auto
+NIO       # NIO Inc
+XPEV      # XPeng
+YMM       # Full Truck Alliance
+KE        # KE Holdings (Beike)
+TAL       # TAL Education
+EDU       # New Oriental Education
+ZTO       # ZTO Express
+HTHT      # H World (Huazhu)
+VIPS      # Vipshop
+QFIN      # Qifu Technology
+LX        # LexinFintech
+FUTU      # Futu Holdings
+TIGR      # UP Fintech
+YUMC      # Yum China
+BGNE      # BeiGene
+ZLAB      # Zai Lab
+LU        # Lufax
+ATAT      # Atour Lifestyle
+NOAH      # Noah Holdings
+DADA      # Dada Nexus
+
+# === Hong Kong-listed (HKEx primary), English transcripts ===
+0700.HK    # Tencent
+9988.HK    # Alibaba HK
+3690.HK    # Meituan
+1024.HK    # Kuaishou
+9618.HK    # JD.com HK
+9999.HK    # NetEase HK
+1810.HK    # Xiaomi
+2382.HK    # Sunny Optical
+0992.HK    # Lenovo Group
+0388.HK    # HKEX (Hong Kong Exchange)
+1299.HK    # AIA Group
+0005.HK    # HSBC Holdings
+0941.HK    # China Mobile
+0939.HK    # China Construction Bank
+1398.HK    # ICBC
+3988.HK    # Bank of China
+2318.HK    # Ping An Insurance
+2628.HK    # China Life Insurance
+0883.HK    # CNOOC
+0857.HK    # PetroChina
+0386.HK    # Sinopec
+1109.HK    # China Resources Land
+2899.HK    # Zijin Mining
+6862.HK    # Haidilao
+9888.HK    # Baidu HK
+2020.HK    # ANTA Sports
+2331.HK    # Li Ning
+6618.HK    # JD Health
+1093.HK    # CSPC Pharma
+1177.HK    # Sino Biopharm
+2269.HK    # WuXi Biologics
